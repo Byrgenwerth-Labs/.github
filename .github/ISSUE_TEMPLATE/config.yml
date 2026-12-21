@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: A rights holder's concern, or a vulnerability
+    url: https://github.com/Byrgenwerth-Labs/.github/blob/main/SECURITY.md
+    about: Not in public. How to reach us privately.

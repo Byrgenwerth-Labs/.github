@@ -1,0 +1,19 @@
+name: A finding
+description: Something read wrong, a function that does not match, a tool that breaks.
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What was seen
+      description: The function, file or command, and what it did.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What was expected
+  - type: input
+    id: version
+    attributes:
+      label: The game's build
+      description: The executable and its version, or its SHA-256. Never attach the executable itself.
