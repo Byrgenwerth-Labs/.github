@@ -46,7 +46,7 @@
 <table>
 <tr>
 <td>
-<details>
+<details open>
 <summary><b>The method</b></summary>
 
 <br>
@@ -64,7 +64,7 @@
 </tr>
 <tr>
 <td>
-<details>
+<details open>
 <summary><b>Disclaimer</b></summary>
 
 <br>
