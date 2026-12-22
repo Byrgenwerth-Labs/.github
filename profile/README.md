@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>[what is being read](#what-is-being-read) &nbsp;·&nbsp; [the method](#the-method) &nbsp;·&nbsp; [the site](https://byrgenwerthlabs.dev) &nbsp;·&nbsp; [write to us](https://github.com/Byrgenwerth-Labs)</sub>
+<sub>[what is being read](#what-is-being-read) &nbsp;·&nbsp; [how it is taught](#how-it-is-taught) &nbsp;·&nbsp; [the method](#the-method) &nbsp;·&nbsp; [the site](https://byrgenwerthlabs.dev) &nbsp;·&nbsp; [write to us](https://github.com/Byrgenwerth-Labs)</sub>
 
 </div>
 
@@ -36,6 +36,28 @@
 <div align="center">
 
 <sub>[repository](https://github.com/Byrgenwerth-Labs/sev2-decomp) &nbsp;·&nbsp; [what has been read](https://github.com/Byrgenwerth-Labs/sev2-decomp/blob/main/docs/status.md) &nbsp;·&nbsp; [the way in](https://github.com/Byrgenwerth-Labs/sev2-decomp/blob/main/AGENTS.md)</sub>
+
+</div>
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/heading-taught-dark.svg">
+  <img src="assets/heading-taught-light.svg" alt="How it is taught" width="100%">
+</picture>
+
+<a id="how-it-is-taught"></a>
+
+<a href="https://github.com/Byrgenwerth-Labs/Game-Decompilation-Skill-For-Claude">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/decompilation-skills-dark.svg">
+  <img src="assets/decompilation-skills-light.svg" alt="Game Decompilation, skills for Claude. How a reading is taught. Seven skills, written by lemiur. Open to all." width="100%">
+</picture>
+</a>
+
+<div align="center">
+
+<sub>[repository](https://github.com/Byrgenwerth-Labs/Game-Decompilation-Skill-For-Claude) &nbsp;·&nbsp; [the skills](https://github.com/Byrgenwerth-Labs/Game-Decompilation-Skill-For-Claude#the-skills) &nbsp;·&nbsp; [quick start](https://github.com/Byrgenwerth-Labs/Game-Decompilation-Skill-For-Claude#quick-start)</sub>
 
 </div>
 
