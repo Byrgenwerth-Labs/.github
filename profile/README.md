@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>[what is being read](#what-is-being-read) &nbsp;·&nbsp; [the method](#the-method) &nbsp;·&nbsp; [write to us](https://github.com/Byrgenwerth-Labs)</sub>
+<sub>[what is being read](#what-is-being-read) &nbsp;·&nbsp; [the method](#the-method) &nbsp;·&nbsp; [the site](https://byrgenwerthlabs.dev) &nbsp;·&nbsp; [write to us](https://github.com/Byrgenwerth-Labs)</sub>
 
 </div>
 
